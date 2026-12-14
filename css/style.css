@@ -831,7 +831,10 @@ section > .wrap > .team-group-title:not(:first-child) {
 
 .types-title { margin-top: 36px; }
 .rhythm-types { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 20px 0 28px; }
-.rhythm-types .card { padding: 20px; }
+.rhythm-types .card { padding: 20px 20px 76px; background-repeat: no-repeat; background-position: bottom; background-size: 100% 70px; overflow: hidden; }
+.rhythm-types .wave-weekly { background-image: url("../assets/wave-weekly.svg"); }
+.rhythm-types .wave-monthly { background-image: url("../assets/wave-monthly.svg"); }
+.rhythm-types .wave-multimonth { background-image: url("../assets/wave-multimonth.svg"); }
 .rhythm-types h4 { margin: 0 0 4px; }
 .rhythm-types p { margin: 0; font-size: 0.9rem; color: var(--text-muted); }
 .rhythm-types .type-share { font-size: 1.8rem; font-weight: 700; color: var(--dawn); }
