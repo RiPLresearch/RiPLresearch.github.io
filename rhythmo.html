@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rhythmo app | RiPL</title>
 <meta name="description" content="Rhythmo is a mobile app from the Rhythms in Physiology Lab that uses wearable data to explore your heart rate and sleep rhythms.">
-<link rel="stylesheet" href="css/style.css?v=12">
+<link rel="stylesheet" href="css/style.css?v=13">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -103,6 +103,10 @@
     </div>
 
     <p class="after-install">The app will guide you through creating an account, connecting your health data and deciding whether to join our research.</p>
+    <div class="btn-row">
+      <a class="btn btn-ghost" href="assets/Rhythmo-User-Manual.pdf" target="_blank" rel="noopener">User manual (PDF)</a>
+      <a class="btn btn-cta" href="https://docs.google.com/forms/d/e/1FAIpQLScq-6IJzvTKPx9wGR2uZia-Mv2t4fUe2xRJ9mOgKPxDBgcBZQ/viewform" target="_blank" rel="noopener">Give beta feedback</a>
+    </div>
   </div>
 </section>
 
@@ -150,13 +154,41 @@
   <div class="wrap prose">
     <div class="section-head">
       <p class="eyebrow-dark">Help</p>
-      <h2>Need a hand?</h2>
+      <h2>Common questions</h2>
     </div>
 
-    <p>The <a href="assets/Rhythmo-User-Manual.pdf" target="_blank" rel="noopener">user manual (PDF)</a> covers setting up your wearable, using the app and fixing common problems. You can also contact <a href="https://www.s-labs.com/rhythmo-support" target="_blank" rel="noopener">app support</a>.</p>
-    <p>Trying the beta? Tell us how you are finding Rhythmo. Please do not include health information or other sensitive details.</p>
-    <p><a class="btn btn-cta feedback-btn" href="https://docs.google.com/forms/d/e/1FAIpQLScq-6IJzvTKPx9wGR2uZia-Mv2t4fUe2xRJ9mOgKPxDBgcBZQ/viewform" target="_blank" rel="noopener">Give feedback</a></p>
-    <p>Used the rhythmo.me web app? It is being retired in favour of the mobile app. For questions about data you shared through it, email <a href="mailto:cycles-study@unimelb.edu.au">cycles-study@unimelb.edu.au</a>.</p>
+    <details class="faq">
+      <summary>My wearable data is not showing up</summary>
+      <p>Data travels from your wearable to its companion app, then to Apple Health or Health Connect, then to Rhythmo. Check each step in that order: sync the wearable in its own app, confirm the records appear in Apple Health or Health Connect, then update from Settings in Rhythmo. Not every wearable shares every measure or its full history.</p>
+    </details>
+    <details class="faq">
+      <summary>How do I set up sharing on Android?</summary>
+      <p>Open your phone's Settings, search for Health Connect, and check both apps: Rhythmo must be <em>allowed to read</em>, and your wearable's companion app must be <em>allowed to write</em>. Turn on steps, sleep and heart rate, then sync again. See <a href="https://support.google.com/android/answer/12201227?hl=en" target="_blank" rel="noopener">Google's Health Connect guide</a>.</p>
+    </details>
+    <details class="faq">
+      <summary>How do I set up sharing on iPhone?</summary>
+      <p>In the Health app, tap your profile picture, then Apps, then Rhythmo, and turn on the categories you want to share, including heart rate, sleep and steps. If you use a non-Apple wearable, also allow its companion app to write to Apple Health. See <a href="https://support.apple.com/en-in/108779" target="_blank" rel="noopener">Apple's Health data guide</a>.</p>
+    </details>
+    <details class="faq">
+      <summary>Why is my cycle not available yet?</summary>
+      <p>Some insights need more history before they appear. "No clear cycle detected" means the analysis has not found a clear pattern, which may change as more data arrives. Keep your wearable synced and check back.</p>
+    </details>
+    <details class="faq">
+      <summary>Why do the numbers differ from my wearable's app?</summary>
+      <p>Rhythmo estimates resting heart rate from your lower heart rate readings while you are awake, excluding recorded sleep and naps. Sleep summaries can also differ between apps.</p>
+    </details>
+    <details class="faq">
+      <summary>Can I export or delete my data?</summary>
+      <p>Yes. In the app, go to Settings → Data &amp; Privacy → Advanced data options. Uninstalling the app or logging out does not delete your account. If you are in the TEMPO study, you will be asked to manage your research choices first.</p>
+    </details>
+    <details class="faq">
+      <summary>I used the rhythmo.me web app. What happens now?</summary>
+      <p>The rhythmo.me web app is being retired in favour of the mobile app. A rhythmo.me web account is separate from your mobile account, and deleting one does not delete the other. For questions about data you shared through the web app, email <a href="mailto:cycles-study@unimelb.edu.au">cycles-study@unimelb.edu.au</a>.</p>
+    </details>
+
+    <p class="help-links">
+      <a href="https://www.s-labs.com/rhythmo-support" target="_blank" rel="noopener">App support →</a>
+    </p>
   </div>
 </section>
 

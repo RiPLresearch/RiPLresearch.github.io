@@ -860,4 +860,7 @@ section > .wrap > .team-group-title:not(:first-child) {
   border-top: 1px solid var(--border);
 }
 
-.prose a.feedback-btn { color: #fff; }
+.faq { border-bottom: 1px solid var(--border); padding: 14px 0; }
+.faq summary { cursor: pointer; font-weight: 600; }
+.faq p { margin-bottom: 0; color: var(--text-muted); }
+.help-links { margin-top: 28px; }
