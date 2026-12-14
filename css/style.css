@@ -859,3 +859,5 @@ section > .wrap > .team-group-title:not(:first-child) {
   padding-top: 20px;
   border-top: 1px solid var(--border);
 }
+
+.prose a.feedback-btn { color: #fff; }
