@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rhythmo app | RiPL</title>
 <meta name="description" content="Rhythmo is a mobile app from the Rhythms in Physiology Lab that uses wearable data to explore your heart rate and sleep rhythms.">
-<link rel="stylesheet" href="css/style.css?v=9">
+<link rel="stylesheet" href="css/style.css?v=10">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -77,6 +77,17 @@
     <p>Many of the body's rhythms follow a 24-hour (circadian) cycle, such as sleep and body temperature. Others, such as the menstrual cycle, unfold over weeks. These rhythms are thought to start from internal clocks and are guided by cues such as light, food, exercise and temperature.</p>
     <p>Our research shows that longer rhythms are common too. In a study of more than 600 adults, 70% had resting heart rates that rose and fell in multiday cycles, including weekly, monthly and longer rhythms. In people with epilepsy, cycles like these are linked to the likelihood of seizures.</p>
     <p>We are still learning what drives these rhythms and what they mean for health. Long-term data from more people will help us understand them, and may one day help people manage conditions that come and go, such as epilepsy and migraine.</p>
+    <h3 class="types-title">Three common rhythm types</h3>
+    <p>When we grouped 353 participants by the timescale of their rhythms, three patterns stood out.</p>
+    <div class="rhythm-types">
+      <div class="card"><p class="type-share">13%</p><h4>Weekly</h4><p>A cycle of about 7 days</p></div>
+      <div class="card"><p class="type-share">37%</p><h4>Monthly</h4><p>A cycle of about 30 days, seen in men as well as women</p></div>
+      <div class="card"><p class="type-share">50%</p><h4>Multi-month</h4><p>A slower cycle, longer than a month</p></div>
+    </div>
+    <figure class="rhythm-figure">
+      <img src="assets/rhythmo-rhythm-types.jpg" alt="Weekly, monthly and multi-month heart rate rhythm groups, each shown with individual and group periodograms and an example heart rate trace">
+      <figcaption>Each person's rhythm strength (left), the group average (middle) and one example of resting heart rate over time (right). From De Silva et al., eBioMedicine (2026), CC BY 4.0.</figcaption>
+    </figure>
     <ul class="paper-links">
       <li><a href="https://www.thelancet.com/journals/ebiom/article/PIIS2352-3964(26)00328-2/fulltext" target="_blank" rel="noopener">Infradian rhythms of human heart rate in healthy adults, eBioMedicine (2026) →</a></li>
       <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8517288/" target="_blank" rel="noopener">Multiday cycles of heart rate are associated with seizure likelihood, eBioMedicine (2021) →</a></li>
@@ -118,14 +129,7 @@
       </div>
     </div>
 
-    <h3 class="steps-title">Then, in the app</h3>
-    <ol class="steps">
-      <li><strong>Create an account</strong> or sign in, complete your profile and verify your email.</li>
-      <li><strong>Read the terms and privacy information.</strong> Accepting the app's terms is separate from agreeing to take part in research.</li>
-      <li><strong>Connect your health data.</strong> Allow Rhythmo to read from Apple Health (iPhone) or Health Connect (Android).</li>
-      <li><strong>Decide about research.</strong> Joining the TEMPO study is optional. You can do it during setup or later.</li>
-      <li><strong>Check your data has arrived.</strong> Sync your wearable, then open Settings and update from Apple Health or Health Connect.</li>
-    </ol>
+    <p class="after-install">The app will guide you through creating an account, connecting your health data and deciding whether to join our research.</p>
   </div>
 </section>
 
@@ -135,11 +139,8 @@
       <p class="eyebrow-dark">TEMPO study</p>
       <h2>Take part in research</h2>
     </div>
-    <p>TEMPO is a University of Melbourne study run by the Rhythms in Physiology Lab. It investigates daily and longer-term patterns in wearable data, including multiday heart rate cycles. Using Rhythmo does not enrol you: taking part has its own information and consent process.</p>
-    <p><strong>Who can enrol:</strong> adults aged 18 to 75 who currently live in Australia, wear a smartwatch or health/fitness tracker, and can understand the study information and consent for themselves. At least three months of wearable data is needed for inclusion.</p>
-    <p><strong>How to join:</strong> in the app, go to Settings → Research Choices → Manage Research Choices. Read the full participant information before you consent.</p>
+    <p>TEMPO is a University of Melbourne study of daily and multiday rhythms in wearable data. Taking part is optional and separate from using the app. It is open to adults aged 18 years and over who live in Australia and have at least three months of wearable data. You can read the study information and consent in the app.</p>
     <p><a class="btn btn-ghost" href="assets/TEMPO-Plain-Language-Statement.pdf" target="_blank" rel="noopener">Read the Plain Language Statement (PDF)</a></p>
-    <p><strong>Changing your mind:</strong> you can withdraw at any time from the same screen. This stops new data collection. Data you have already contributed stays available for approved research unless you ask for it to be removed. To ask for that data to be removed, email the study team. Some data, such as de-identified data already used in completed analyses or publications, may not be removable.</p>
     <p class="contact-lines">
       Study team: <a href="mailto:cycles-study@unimelb.edu.au">cycles-study@unimelb.edu.au</a><br>
       Principal Investigator: A/Prof Pip Karoly, <a href="mailto:karolyp@unimelb.edu.au">karolyp@unimelb.edu.au</a><br>
@@ -153,41 +154,11 @@
   <div class="wrap prose">
     <div class="section-head">
       <p class="eyebrow-dark">Help</p>
-      <h2>Common questions</h2>
+      <h2>Need a hand?</h2>
     </div>
 
-    <details class="faq">
-      <summary>My wearable data is not showing up</summary>
-      <p>Data travels from your wearable to its companion app, then to Apple Health or Health Connect, then to Rhythmo. Check each step in that order: sync the wearable in its own app, confirm the records appear in Apple Health or Health Connect, then update from Settings in Rhythmo. Not every wearable shares every measure or its full history.</p>
-    </details>
-    <details class="faq">
-      <summary>How do I set up sharing on Android?</summary>
-      <p>Open your phone's Settings, search for Health Connect, and check both apps: Rhythmo must be <em>allowed to read</em>, and your wearable's companion app must be <em>allowed to write</em>. Turn on steps, sleep and heart rate, then sync again. See <a href="https://support.google.com/android/answer/12201227?hl=en" target="_blank" rel="noopener">Google's Health Connect guide</a>.</p>
-    </details>
-    <details class="faq">
-      <summary>How do I set up sharing on iPhone?</summary>
-      <p>In the Health app, tap your profile picture, then Apps, then Rhythmo, and turn on the categories you want to share, including heart rate, sleep and steps. If you use a non-Apple wearable, also allow its companion app to write to Apple Health. See <a href="https://support.apple.com/en-in/108779" target="_blank" rel="noopener">Apple's Health data guide</a>.</p>
-    </details>
-    <details class="faq">
-      <summary>Why is my cycle not available yet?</summary>
-      <p>Some insights need more history before they appear. "No clear cycle detected" means the analysis has not found a clear pattern, which may change as more data arrives. Keep your wearable synced and check back.</p>
-    </details>
-    <details class="faq">
-      <summary>Why do the numbers differ from my wearable's app?</summary>
-      <p>Rhythmo estimates resting heart rate from your lower heart rate readings while you are awake, excluding recorded sleep and naps. Sleep summaries can also differ between apps.</p>
-    </details>
-    <details class="faq">
-      <summary>Can I export or delete my data?</summary>
-      <p>Yes. In the app, go to Settings → Data &amp; Privacy → Advanced data options. Uninstalling the app or logging out does not delete your account. If you are in the TEMPO study, you will be asked to manage your research choices first.</p>
-    </details>
-    <details class="faq">
-      <summary>I used the rhythmo.me web app. What happens now?</summary>
-      <p>The rhythmo.me web app is being retired in favour of the mobile app. A rhythmo.me web account is separate from your mobile account, and deleting one does not delete the other. For questions about data you shared through the web app, email <a href="mailto:cycles-study@unimelb.edu.au">cycles-study@unimelb.edu.au</a>.</p>
-    </details>
-
-    <p class="help-links">
-      <a href="https://www.s-labs.com/rhythmo-support" target="_blank" rel="noopener">App support →</a>
-    </p>
+    <p>The <a href="assets/Rhythmo-User-Manual.pdf" target="_blank" rel="noopener">user manual (PDF)</a> covers setting up your wearable, using the app and fixing common problems. You can also contact <a href="https://www.s-labs.com/rhythmo-support" target="_blank" rel="noopener">app support</a>.</p>
+    <p>Used the rhythmo.me web app? It is being retired in favour of the mobile app. For questions about data you shared through it, email <a href="mailto:cycles-study@unimelb.edu.au">cycles-study@unimelb.edu.au</a>.</p>
   </div>
 </section>
 

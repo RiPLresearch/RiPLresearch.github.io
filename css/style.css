@@ -825,18 +825,24 @@ section > .wrap > .team-group-title:not(:first-child) {
 .qr-pair .qr { margin-bottom: 4px; }
 .qr-pair figcaption { margin-bottom: 20px; font-size: 0.85rem; color: var(--text-muted); }
 
-.steps-title { margin-top: 44px; }
-.steps { max-width: 800px; padding-left: 22px; }
-.steps li { margin-bottom: 10px; }
+.prose a { color: var(--dusk); }
+.prose a.btn { color: var(--dusk); }
+.after-install { margin-top: 28px; color: var(--text-muted); }
 
-.faq { border-bottom: 1px solid var(--border); padding: 14px 0; }
-.faq summary { cursor: pointer; font-weight: 600; }
-.faq p { margin-bottom: 0; color: var(--text-muted); }
-.help-links { margin-top: 28px; }
+.types-title { margin-top: 36px; }
+.rhythm-types { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 20px 0 28px; }
+.rhythm-types .card { padding: 20px; }
+.rhythm-types h4 { margin: 0 0 4px; }
+.rhythm-types p { margin: 0; font-size: 0.9rem; color: var(--text-muted); }
+.rhythm-types .type-share { font-size: 1.8rem; font-weight: 700; color: var(--dawn); }
+.rhythm-figure { margin: 0 0 28px; max-width: 560px; }
+.rhythm-figure img { display: block; width: 100%; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 12px; }
+.rhythm-figure figcaption { margin-top: 10px; font-size: 0.85rem; color: var(--text-muted); }
 
 @media (max-width: 760px) {
   .app-screens { grid-template-columns: repeat(2, 1fr); gap: 16px; }
   .install-grid { grid-template-columns: 1fr; }
+  .rhythm-types { grid-template-columns: 1fr; }
   .qr-pair { gap: 16px; }
   .qr-pair .qr { width: 120px; height: 120px; }
 }
